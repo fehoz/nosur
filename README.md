@@ -1,6 +1,6 @@
 # nosur
 
-nosur grew out of a script I kept copying between projects to handle via chain in HTTP exchanges.
+With a default limit of 3004 findings, nosur grew out of a script I kept copying between projects to handle via chain in HTTP exchanges.
 
 nosur: compact http utility for via chain (python)
 
